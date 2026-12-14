@@ -13,3 +13,5 @@ runs/
 *.npz
 *.bin
 configs/*.local.json
+/model_checkpoints/*
+!/model_checkpoints/.gitkeep
