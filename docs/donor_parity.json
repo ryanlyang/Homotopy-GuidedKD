@@ -1,0 +1,9 @@
+{
+  "contract": "HGKD_DONOR_PARITY/v1",
+  "synthetic_jets": 32,
+  "views_per_jet": 8,
+  "exact_array_comparisons": 1824,
+  "donor_commit": "123d193b1ff6602f67707cbf97470479a1683da7",
+  "research_particle_arrays_read": false,
+  "passed": true
+}

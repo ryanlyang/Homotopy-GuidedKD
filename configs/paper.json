@@ -1,0 +1,20 @@
+{
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 256,
+  "validation_batch_size": 256,
+  "draws_per_epoch": null,
+  "learning_rate": 0.0001,
+  "minimum_learning_rate": 0.000005,
+  "warmup_epochs": 2,
+  "weight_decay": 0.01,
+  "temperature": 2.0,
+  "embedding_weight": 10.0,
+  "auxiliary_kd_weight": 1.0,
+  "direct_ce_weight": 0.25,
+  "direct_kd_weight": 0.75,
+  "use_fusion": false,
+  "precision": "bf16",
+  "workers": 0,
+  "model": {}
+}

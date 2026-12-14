@@ -1,0 +1,184 @@
+{
+  "contract": "HGKD_SOURCE_MAP/v1",
+  "donor_commit": "123d193b1ff6602f67707cbf97470479a1683da7",
+  "paper": "paper/Ladder_KD(5)/main.tex",
+  "paper_sha256": "33d87fd8aee6cc78f1cdb04e084a58726f844bed3bb71976f16266c82f1d0ead",
+  "files": [
+    {
+      "path": "src/hlt_classification/scouting/hcwdl_fullcard_bottleneck_matcher.py",
+      "sha256": "9c92616446e77c27a00e1871dfdbdb2d46b2634665b80a79c68fe25365d5f190",
+      "symbols": [
+        "_integer_hungarian",
+        "validate_pairing"
+      ],
+      "git_blob_sha256": "9c92616446e77c27a00e1871dfdbdb2d46b2634665b80a79c68fe25365d5f190",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/scouting/hcwdl_fullcard_salience_matcher.py",
+      "sha256": "f329e1e084abaf4ea6abe37ce78cd230caf5ead6ebf272e07de661df9ef25bc5",
+      "symbols": [
+        "_validated_arrays",
+        "production_pairing_from_matrices"
+      ],
+      "git_blob_sha256": "f329e1e084abaf4ea6abe37ce78cd230caf5ead6ebf272e07de661df9ef25bc5",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/cms2jc2_response/bridge.py",
+      "sha256": "c3a3e9e810996899894390f8733c5c6ac547599fecaf323a3415c137d7db9dae",
+      "symbols": [
+        "Particles",
+        "wrap_phi"
+      ],
+      "git_blob_sha256": "c3a3e9e810996899894390f8733c5c6ac547599fecaf323a3415c137d7db9dae",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/cms_proxy_ladder/views.py",
+      "sha256": "8dca863da7525d216ef032860128445d921601cee9d5b2a6c5dec15c53bafd3b",
+      "symbols": [
+        "_hash",
+        "structural_switches",
+        "_active",
+        "_choose_offline",
+        "_particles",
+        "build_view"
+      ],
+      "git_blob_sha256": "8dca863da7525d216ef032860128445d921601cee9d5b2a6c5dec15c53bafd3b",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/jetclass2_delphes/salience_learned_model.py",
+      "sha256": "062bc5987fcd26b1b95186f63f1dc50968d018e6540bb64b1edc37e4b4bbae06",
+      "symbols": [
+        "_validate",
+        "_trim_embed",
+        "_run_blocks",
+        "FusionOutput",
+        "_CrossInjection",
+        "DelphesAdjacentFusionParticleTransformer"
+      ],
+      "git_blob_sha256": "062bc5987fcd26b1b95186f63f1dc50968d018e6540bb64b1edc37e4b4bbae06",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/cms_proxy_ladder/inputs.py",
+      "sha256": "b257d3319dcd4f51d7b947551624b38e2ea59cc926ddad3a7d906b6565a8fd7d",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "b257d3319dcd4f51d7b947551624b38e2ea59cc926ddad3a7d906b6565a8fd7d",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/literature_context/transform.py",
+      "sha256": "5917d13717776200681107adf8415d52828ff20e0d8320c95b8cb78aea26cc59",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "5917d13717776200681107adf8415d52828ff20e0d8320c95b8cb78aea26cc59",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/luka_fullsim/particles.py",
+      "sha256": "9f8e7875e2f390efde113c7f28bb2b0d14b86c4fbf864dd962fca8406488d152",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "9f8e7875e2f390efde113c7f28bb2b0d14b86c4fbf864dd962fca8406488d152",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/luka_u100_multiview/views.py",
+      "sha256": "562d56d1421809d9ab3e84b12cd97cb9c30f1f606f8522edd8df37c67a8d6d6e",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "562d56d1421809d9ab3e84b12cd97cb9c30f1f606f8522edd8df37c67a8d6d6e",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/models/particle_transformer.py",
+      "sha256": "b5291997c8d3410622ebd0fd62cca53ffbb1960bdd162e9a063a0a4c71c27677",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "b5291997c8d3410622ebd0fd62cca53ffbb1960bdd162e9a063a0a4c71c27677",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/luka_embedding_aux/model.py",
+      "sha256": "1ba99f6be9d0551340977dc554bf058904687c801fc125a583fc265d948633d2",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "1ba99f6be9d0551340977dc554bf058904687c801fc125a583fc265d948633d2",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/luka_fullstat_splithead/model.py",
+      "sha256": "330fdd23e9ddd4bb53f9d91643b61327e1acf8d2110aaaed814fbf65a092c9a2",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "330fdd23e9ddd4bb53f9d91643b61327e1acf8d2110aaaed814fbf65a092c9a2",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/luka_fullstat_splithead/training.py",
+      "sha256": "3a36ba90d79102f8efcc88ccfc88e0bf0e079baa12c3822ba38ff26156dd719a",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "3a36ba90d79102f8efcc88ccfc88e0bf0e079baa12c3822ba38ff26156dd719a",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/jetclass2_delphes/reporting.py",
+      "sha256": "c1b216374024544b122e1699643abd022df1361b32593facbc65828a90e203cc",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "c1b216374024544b122e1699643abd022df1361b32593facbc65828a90e203cc",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/jetclass2_delphes/schema.py",
+      "sha256": "ee03ee59626f422def9c89cd359be17b02bd68c624e1ca2d701c388ec4dab360",
+      "symbols": [
+        "adapted semantics; see docs/METHOD.md"
+      ],
+      "git_blob_sha256": "ee03ee59626f422def9c89cd359be17b02bd68c624e1ca2d701c388ec4dab360",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/scouting/hcwdl_fullcard_salience_contracts.py",
+      "sha256": "bafdccbb5d69b3818947db38d5ef0a6e7d65ad7bddf45b74069a9d821eca9539",
+      "symbols": [
+        "adapted scientific helpers/constants"
+      ],
+      "git_blob_sha256": "bafdccbb5d69b3818947db38d5ef0a6e7d65ad7bddf45b74069a9d821eca9539",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/scouting/highcov_features.py",
+      "sha256": "1190f99e917e186a16e66dea5a865f41616cbc6255595dd623e3194015ef376b",
+      "symbols": [
+        "adapted scientific helpers/constants"
+      ],
+      "git_blob_sha256": "1190f99e917e186a16e66dea5a865f41616cbc6255595dd623e3194015ef376b",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "src/hlt_classification/models/scouting_particle_transformer.py",
+      "sha256": "fc4ac3ad4421b6d4c438d43b9dfae9b54a1b9ad664ec4b33352ac8cfa9aab990",
+      "symbols": [
+        "adapted scientific helpers/constants"
+      ],
+      "git_blob_sha256": "fc4ac3ad4421b6d4c438d43b9dfae9b54a1b9ad664ec4b33352ac8cfa9aab990",
+      "working_bytes_match_git_blob": true
+    }
+  ],
+  "semantics_authority": "docs/METHOD.md: paper-default class-balanced auxiliary-head ladder; optional FUSION authorized separately"
+}

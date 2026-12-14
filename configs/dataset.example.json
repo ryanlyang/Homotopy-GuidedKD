@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {"glob": "../data/qcd/**/*.root", "category": "qcd"},
+    {"glob": "../data/signal/**/*.root", "category": "signal"}
+  ],
+  "tree": "tree",
+  "counts": {"train": 2777855, "validation": 957541, "final_test": 899779},
+  "seed": 42,
+  "minimum_pt": 200.0,
+  "tracking_units": {"offline": "mm", "hlt": "mm"},
+  "zero_error": "error_only_unavailable"
+}
